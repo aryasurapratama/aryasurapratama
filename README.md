@@ -1,10 +1,3 @@
-<p align="center">
-  <a href="https://aryasurapratama.github.io/"><strong>Portofolio ↗</strong></a> &nbsp;·&nbsp;
-  <a href="https://softklinik.my.id/"><strong>SoftKlinik ↗</strong></a> &nbsp;·&nbsp;
-  <a href="https://scholar.google.com/citations?user=KmvcpXoAAAAJ&hl=id"><strong>Publikasi ↗</strong></a> &nbsp;·&nbsp;
-  <a href="https://wa.me/6282232623434"><strong>Hubungi ↗</strong></a>
-</p>
-
 Dosen tetap di **Jinarakkhita Buddhist College of Lampung** dan **Founder & Technology Lead di SoftKlinik**. Saya mengajar Teknologi Informasi dan Komunikasi serta mengembangkan website, aplikasi, dan sistem digital untuk kebutuhan pendidikan dan organisasi.
 
 ## Bidang fokus
