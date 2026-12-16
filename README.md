@@ -1,8 +1,3 @@
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/profile-banner-mobile.svg" />
-  <img src="assets/profile-banner.svg" alt="Arya Sura Pratama,M.Kom. — Dosen dan Technology Lead. Bandar Lampung, Indonesia." width="100%" />
-</picture>
-
 <p align="center">
   <a href="https://aryasurapratama.github.io/"><strong>Portofolio ↗</strong></a> &nbsp;·&nbsp;
   <a href="https://softklinik.my.id/"><strong>SoftKlinik ↗</strong></a> &nbsp;·&nbsp;
